@@ -124,10 +124,10 @@ class Me {
   <h1> Recent Activity </h1>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#66](https://github.com/Valenced/valenced-community-plugins/pull/66#issuecomment-7379549563) in [Valenced/valenced-community-plugins](https://github.com/Valenced/valenced-community-plugins)
-2. 💪 Opened PR [#69](https://github.com/LED-N/Fortnite-ChestCounter/pull/69) in [LED-N/Fortnite-ChestCounter](https://github.com/LED-N/Fortnite-ChestCounter)
-3. 💪 Opened PR [#1](https://github.com/workshop-client/workshop-client/pull/1) in [workshop-client/workshop-client](https://github.com/workshop-client/workshop-client)
-4. 💪 Opened PR [#27](https://github.com/sunbird-tools/sunbird/pull/27) in [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird)
-5. 🎉 Merged PR [#8](https://github.com/sunbird-tools/sunbird/pull/8) in [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird)
-6. 💪 Opened PR [#8](https://github.com/sunbird-tools/sunbird/pull/8) in [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird)
+1. 🎉 Merged PR [#6](https://github.com/FutureDeveloperZ/enikk-locale/pull/6) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
+2. 🗣 Commented on [#66](https://github.com/Valenced/valenced-community-plugins/pull/66#issuecomment-7379549563) in [Valenced/valenced-community-plugins](https://github.com/Valenced/valenced-community-plugins)
+3. 💪 Opened PR [#69](https://github.com/LED-N/Fortnite-ChestCounter/pull/69) in [LED-N/Fortnite-ChestCounter](https://github.com/LED-N/Fortnite-ChestCounter)
+4. 💪 Opened PR [#1](https://github.com/workshop-client/workshop-client/pull/1) in [workshop-client/workshop-client](https://github.com/workshop-client/workshop-client)
+5. 💪 Opened PR [#27](https://github.com/sunbird-tools/sunbird/pull/27) in [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird)
+6. 🎉 Merged PR [#8](https://github.com/sunbird-tools/sunbird/pull/8) in [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird)
 <!--END_SECTION:activity-->
