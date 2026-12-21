@@ -124,10 +124,10 @@ class Me {
   <h1> Recent Activity </h1>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
-2. 🗣 Commented on [#1535](https://github.com/caelestia-kde/caelestia/issues/1535#issuecomment-7642928213) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
-3. ❗ Opened issue [#1535](https://github.com/caelestia-kde/caelestia/issues/1535) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
-4. 🎉 Merged PR [#6](https://github.com/FutureDeveloperZ/enikk-locale/pull/6) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
-5. 🗣 Commented on [#66](https://github.com/Valenced/valenced-community-plugins/pull/66#issuecomment-7379549563) in [Valenced/valenced-community-plugins](https://github.com/Valenced/valenced-community-plugins)
-6. 💪 Opened PR [#69](https://github.com/LED-N/Fortnite-ChestCounter/pull/69) in [LED-N/Fortnite-ChestCounter](https://github.com/LED-N/Fortnite-ChestCounter)
+1. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
+2. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
+3. 🗣 Commented on [#1535](https://github.com/caelestia-kde/caelestia/issues/1535#issuecomment-7642928213) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
+4. ❗ Opened issue [#1535](https://github.com/caelestia-kde/caelestia/issues/1535) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
+5. 🎉 Merged PR [#6](https://github.com/FutureDeveloperZ/enikk-locale/pull/6) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
+6. 🗣 Commented on [#66](https://github.com/Valenced/valenced-community-plugins/pull/66#issuecomment-7379549563) in [Valenced/valenced-community-plugins](https://github.com/Valenced/valenced-community-plugins)
 <!--END_SECTION:activity-->
