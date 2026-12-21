@@ -124,10 +124,10 @@ class Me {
   <h1> Recent Activity </h1>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
-2. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
-3. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
-4. 🗣 Commented on [#1535](https://github.com/caelestia-kde/caelestia/issues/1535#issuecomment-7642928213) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
-5. ❗ Opened issue [#1535](https://github.com/caelestia-kde/caelestia/issues/1535) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
-6. 🎉 Merged PR [#6](https://github.com/FutureDeveloperZ/enikk-locale/pull/6) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
+1. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-7927416791) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+2. 💪 Opened PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+3. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
+4. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
+5. 🗣 Commented on [#1535](https://github.com/caelestia-kde/caelestia/issues/1535#issuecomment-7642928213) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
+6. ❗ Opened issue [#1535](https://github.com/caelestia-kde/caelestia/issues/1535) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
 <!--END_SECTION:activity-->
