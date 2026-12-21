@@ -124,10 +124,10 @@ class Me {
   <h1> Recent Activity </h1>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
-2. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
-3. 🗣 Commented on [#1535](https://github.com/caelestia-kde/caelestia/issues/1535#issuecomment-7642928213) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
-4. ❗ Opened issue [#1535](https://github.com/caelestia-kde/caelestia/issues/1535) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
-5. 🎉 Merged PR [#6](https://github.com/FutureDeveloperZ/enikk-locale/pull/6) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
-6. 🗣 Commented on [#66](https://github.com/Valenced/valenced-community-plugins/pull/66#issuecomment-7379549563) in [Valenced/valenced-community-plugins](https://github.com/Valenced/valenced-community-plugins)
+1. 💪 Opened PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+2. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
+3. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
+4. 🗣 Commented on [#1535](https://github.com/caelestia-kde/caelestia/issues/1535#issuecomment-7642928213) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
+5. ❗ Opened issue [#1535](https://github.com/caelestia-kde/caelestia/issues/1535) in [caelestia-kde/caelestia](https://github.com/caelestia-kde/caelestia)
+6. 🎉 Merged PR [#6](https://github.com/FutureDeveloperZ/enikk-locale/pull/6) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
 <!--END_SECTION:activity-->
