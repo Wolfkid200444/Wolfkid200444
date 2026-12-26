@@ -120,10 +120,10 @@ class Me {
   <h1> Recent Activity </h1>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-8096730482) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
-2. 🗣 Commented on [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51#issuecomment-7998910366) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
-3. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-7927416791) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
-4. 💪 Opened PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
-5. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
-6. 💪 Opened PR [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
+1. 🎉 Merged PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+2. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-8096730482) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+3. 🗣 Commented on [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51#issuecomment-7998910366) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
+4. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-7927416791) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+5. 💪 Opened PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+6. 💪 Opened PR [#7](https://github.com/FutureDeveloperZ/enikk-locale/pull/7) in [FutureDeveloperZ/enikk-locale](https://github.com/FutureDeveloperZ/enikk-locale)
 <!--END_SECTION:activity-->
