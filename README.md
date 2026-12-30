@@ -120,10 +120,10 @@ class Me {
   <h1> Recent Activity </h1>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#1](https://github.com/Wolfkid200444/Silvara/issues/1) in [Wolfkid200444/Silvara](https://github.com/Wolfkid200444/Silvara)
-2. ℹ️ Labeled issue [#1](https://github.com/Wolfkid200444/Silvara/issues/1) in [Wolfkid200444/Silvara](https://github.com/Wolfkid200444/Silvara)
-3. 🎉 Merged PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
-4. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-8096730482) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
-5. 🗣 Commented on [#51](https://github.com/jpbhatt21/integrated-mod-manager/pull/51#issuecomment-7998910366) in [jpbhatt21/integrated-mod-manager](https://github.com/jpbhatt21/integrated-mod-manager)
-6. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-7927416791) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+1. 🗣 Commented on [#1](https://github.com/Wolfkid200444/Silvara/issues/1#issuecomment-8206935696) in [Wolfkid200444/Silvara](https://github.com/Wolfkid200444/Silvara)
+2. 🔒 Closed issue [#1](https://github.com/Wolfkid200444/Silvara/issues/1) in [Wolfkid200444/Silvara](https://github.com/Wolfkid200444/Silvara)
+3. ℹ️ Labeled issue [#1](https://github.com/Wolfkid200444/Silvara/issues/1) in [Wolfkid200444/Silvara](https://github.com/Wolfkid200444/Silvara)
+4. ℹ️ Labeled issue [#1](https://github.com/Wolfkid200444/Silvara/issues/1) in [Wolfkid200444/Silvara](https://github.com/Wolfkid200444/Silvara)
+5. 🎉 Merged PR [#6](https://github.com/Three2001/Silverium---open-source/pull/6) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
+6. 🗣 Commented on [#6](https://github.com/Three2001/Silverium---open-source/pull/6#issuecomment-8096730482) in [Three2001/Silverium---open-source](https://github.com/Three2001/Silverium---open-source)
 <!--END_SECTION:activity-->
